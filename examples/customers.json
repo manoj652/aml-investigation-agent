@@ -1,0 +1,136 @@
+[
+  {
+    "id": "C-01",
+    "name": "Corner Bean Cafe LLC",
+    "type": "business",
+    "accounts": [
+      "A-101"
+    ],
+    "occupation": "Coffee shop",
+    "expected_monthly": "15000",
+    "risk": "medium",
+    "kyc_notes": "Coffee shop; mostly card sales settled by the processor, small weekly cash deposits.",
+    "expected_counterparties": [
+      "card processor",
+      "roastery"
+    ],
+    "expected_countries": []
+  },
+  {
+    "id": "C-02",
+    "name": "Jordan Mills",
+    "type": "individual",
+    "accounts": [
+      "A-202"
+    ],
+    "occupation": "University student",
+    "expected_monthly": "2000",
+    "risk": "low",
+    "kyc_notes": "Student; part-time tutoring income from one agency.",
+    "expected_counterparties": [
+      "tutoring"
+    ],
+    "expected_countries": []
+  },
+  {
+    "id": "C-03",
+    "name": "Northside Dental Group PC",
+    "type": "business",
+    "accounts": [
+      "A-303"
+    ],
+    "occupation": "Dental practice",
+    "expected_monthly": "60000",
+    "risk": "low",
+    "kyc_notes": "Dental practice; receives reimbursements from insurers and health plans; payroll monthly.",
+    "expected_counterparties": [
+      "insurance",
+      "health plan",
+      "dental benefits"
+    ],
+    "expected_countries": []
+  },
+  {
+    "id": "C-04",
+    "name": "Harbor Point Imports Inc",
+    "type": "business",
+    "accounts": [
+      "A-404"
+    ],
+    "occupation": "Furniture importer",
+    "expected_monthly": "80000",
+    "risk": "medium",
+    "kyc_notes": "Imports furniture from one manufacturer; sells to three retailers.",
+    "expected_counterparties": [
+      "furniture",
+      "retail"
+    ],
+    "expected_countries": [
+      "CN"
+    ]
+  },
+  {
+    "id": "C-05",
+    "name": "Evelyn Hart",
+    "type": "individual",
+    "accounts": [
+      "A-505"
+    ],
+    "occupation": "Retired teacher",
+    "expected_monthly": "3000",
+    "risk": "low",
+    "kyc_notes": "Retired. Secondary savings account, little used. 2026-11-18: customer reported an inheritance from the estate of her late brother; probate letter on file.",
+    "expected_counterparties": [
+      "estate",
+      "pension"
+    ],
+    "expected_countries": []
+  },
+  {
+    "id": "C-06",
+    "name": "Saffron Route Trading LLC",
+    "type": "business",
+    "accounts": [
+      "A-606"
+    ],
+    "occupation": "Spice importer",
+    "expected_monthly": "20000",
+    "risk": "high",
+    "kyc_notes": "Imports spices; pays one supplier in Afghanistan about $4,000 a month.",
+    "expected_counterparties": [
+      "spice",
+      "wholesale"
+    ],
+    "expected_countries": [
+      "AF"
+    ]
+  },
+  {
+    "id": "C-07",
+    "name": "Maya Chen",
+    "type": "individual",
+    "accounts": [
+      "A-707"
+    ],
+    "occupation": "Engineer",
+    "expected_monthly": "7000",
+    "risk": "low",
+    "kyc_notes": "Salaried.",
+    "expected_counterparties": [],
+    "expected_countries": []
+  },
+  {
+    "id": "C-08",
+    "name": "Lumen Bakery LLC",
+    "type": "business",
+    "accounts": [
+      "A-808"
+    ],
+    "occupation": "Bakery",
+    "expected_monthly": "25000",
+    "risk": "low",
+    "kyc_notes": "Bakery; card sales.",
+    "expected_counterparties": [],
+    "expected_countries": []
+  }
+]

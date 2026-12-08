@@ -1,0 +1,29 @@
+# Example: stream each day's transactions through detection and investigate new cases.
+# Copy into .github/workflows/ of a private financial-crime repository.
+name: Investigate new AML cases
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # daily
+  workflow_dispatch:
+
+jobs:
+  service:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      SANCTRI_HOME: ops-data
+      AMLINV_CHECKERS: ${{ vars.AMLINV_CHECKERS }}   # analysts who may approve recommendations
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "aml-investigation-agent[claude] @ git+https://github.com/manoj652/aml-investigation-agent"
+      # Transaction batches (JSONL from the core banking CDC feed) land in ops-data/inbox; KYC in ops-data/reference.
+      - run: amlinv watch ops-data/inbox --reference ops-data/reference --once
+      - run: amlinv cases > cases.txt
+      - run: amlinv verify-audit
+      - uses: actions/upload-artifact@v4
+        with: { name: aml-cases, path: "cases.txt\nops-data/audit.jsonl" }
+      # Analysts approve with `amlinv approve` or POST /recommendations/{id}/approve;
+      # approved SAR drafts appear in ops-data/outbox for e-filing.
